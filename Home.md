@@ -14,4 +14,17 @@ Navigating to the Find Hobby page, you'll find a grid display of various hobbies
 
 - I've left data within the application for display purposes with brief abouts, images etc. The video's are example tutorials that a user could include for their added hobbies. I have not verified these video's for sensitive content but they seem sufficient to me.
 
+- Also included within the cards for each hobby are edit and delete buttons for updating or fixing 
+
+
+### Adding Hobbies
+If you wish to add a hobby to the database, head to the add Hobby page. Fill in the form presented with all the necessary data or leave blank if you wish. The form data includes a hobby name, description, picture URL, difficulty and video URL. When ready, click "Add Hobby" button to submit the form. The hobby you filled in will be added to the database and displayed in the Find Hobby page, which you will also be redirected to after submission to see your new addition.
+
+### Edit / Delete Hobby
+If you want to update information regarding a hobby or fix an error made when you added a hobby. You can use the edit button. This will redirect you to the Edit Hobby page where you can make the modifications you wish with a form. Clicking the submission button will redirect you back to see your edited changes.
+
+To remove a hobby from the database, use the delete button under each entry. This will permanently remove the hobby and it's data from the database. The page will update automatically to show your changes.
+
+
+
 
